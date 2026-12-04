@@ -4,3 +4,4 @@ scripts/photos/node_modules/
 .DS_Store
 scripts/videos/node_modules/
 __pycache__/
+instagram/*.zip
