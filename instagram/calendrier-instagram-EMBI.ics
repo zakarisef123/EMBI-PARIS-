@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EMBI//Calendrier Instagram//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:EMBI · Instagram
+BEGIN:VEVENT
+UID:embi-insta-2026-12-04@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261204T173000Z
+DTEND:20261204T174500Z
+SUMMARY:Instagram EMBI : Maison en pierre · Bordeaux
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance calme et chaleureuse)
+ .\nDossier : instagram/01-ven-4-dec-maison-en-pierre\n\nUne maison en pie
+ rre\, rénovée de fond en comble 🏡\n\nOn a gardé ce qui fait son âm
+ e (moulures\, rosaces\, cheminée\, escalier en bois) et on a tout repens
+ é autour : parquet en bâtons rompus\, bibliothèque bleue et verrière 
+ en chêne sur mesure\, sols en carreaux de ciment\, salles de bains en te
+ rracotta et chambres sous la charpente.\n\nUn seul interlocuteur\, tous l
+ es corps de métier coordonnés\, du premier relevé à la remise des cl
+ és.\n\n📍 Bordeaux\n✉️ Votre projet de rénovation ? Lien en bio.\
+ n\n#EMBI #EMBIParis #renovation #renovationmaison #maisonenpierre #archit
+ ectureinterieure #decointerieure #parquetbatonsrompus #bibliothequesurmes
+ ure #carreauxdeciment #terracotta #bordeaux #artisans
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-05@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T114500Z
+SUMMARY:Instagram EMBI : Appartement haussmannien · Paris 17e
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance lumineuse).\nDossier 
+ : instagram/02-sam-5-dec-appartement-haussmannien\n\nL'haussmannien\, ver
+ sion 2026 ✨\n\nRénovation complète de cet appartement du 17e\, en gar
+ dant moulures et cheminées : parquet en point de Hongrie\, cuisine ouver
+ te avec îlot central\, salles de bains en faïence à chevrons et rangem
+ ents sur mesure dans les chambres et l'entrée.\n\nEMBI\, entreprise gén
+ érale de rénovation tous corps de métier\, à Paris depuis 2007.\n\n
+ 📍 Paris 17e\n✉️ Un appartement à rénover ? Lien en bio.\n\n#EMBI
+  #EMBIParis #renovation #haussmannien #appartementparisien #paris17 #poin
+ tdehongrie #parquet #cuisineouverte #ilotcentral #salledebain #architectu
+ reinterieure #renovationparis
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-07@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261207T113000Z
+DTEND:20261207T114500Z
+SUMMARY:Instagram EMBI : Le Grand Pigalle
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance élégante\, un peu n
+ octurne).\nDossier : instagram/03-lun-7-dec-le-grand-pigalle\n\nDe la fa
+ çade au bar\, tout le bâtiment 🏨\n\nAu Grand Pigalle\, EMBI a mené 
+ les travaux d'embellissement et de rénovation de l'ensemble de l'hôtel 
+ : escaliers\, couloirs\, salles de bains et bar.\n\nRénover un hôtel\, 
+ c'est tenir les délais\, garder le niveau de finition et coordonner tous
+  les corps de métier sur un même chantier.\n\n✉️ Un hôtel à réno
+ ver ? Lien en bio.\n\n#EMBI #EMBIParis #legrandpigalle #hotelparis #renov
+ ationhotel #hotellerie #architectureinterieure #designhotel #pigalle #par
+ is #chantier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-09@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261209T173000Z
+DTEND:20261209T174500Z
+SUMMARY:Instagram EMBI : Appartement lumineux · Paris 8e
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance douce et lumineuse).\
+ nDossier : instagram/04-mer-9-dec-appartement-lumineux\n\nLa lumière com
+ me fil conducteur ☀️\n\nRénovation complète d'un appartement ancien
+  du 8e : parquet en point de Hongrie\, verrière cintrée\, placards sur 
+ mesure de couleur\, salle d'eau avec robinetterie en laiton et papier pei
+ nt\, couloir habillé de lambris.\n\nLe détail qui change tout : la poig
+ née en laiton\, posée au millimètre.\n\n📍 Paris 8e\n✉️ Votre pr
+ ojet ? Lien en bio.\n\n#EMBI #EMBIParis #renovation #appartementparisien 
+ #paris8 #pointdehongrie #verriere #laiton #salledeau #surmesure #architec
+ tureinterieure #decointerieure
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-11@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261211T173000Z
+DTEND:20261211T174500Z
+SUMMARY:Instagram EMBI : Maison à colombages · Honfleur
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance chaleureuse\, coin du
+  feu).\nDossier : instagram/05-ven-11-dec-maison-a-colombages\n\nWeek-end
+  à Honfleur 🍂\n\nUne maison de campagne à colombages\, rénovée en 
+ gardant ses poutres et sa cheminée en pierre : cuisine sur mesure avec p
+ lan en granit\, bibliothèques en bois\, salle à manger et verrière. De
+ hors\, une terrasse en tomettes entourée de murets.\n\nEMBI rénove auss
+ i en dehors de Paris : en Normandie\, en Bretagne\, à Bordeaux…\n\n
+ 📍 Honfleur\, Normandie\n✉️ Une maison à rénover ? Lien en bio.\n
+ \n#EMBI #renovation #maisonnormande #colombages #honfleur #normandie #mai
+ sondecampagne #poutres #cheminee #tomettes #cuisinesurmesure #architectur
+ einterieure
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-14@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261214T113000Z
+DTEND:20261214T114500Z
+SUMMARY:Instagram EMBI : Boutique Loro Piana
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance feutrée\, luxe).\nDo
+ ssier : instagram/06-lun-14-dec-loro-piana\n\nCréer une boutique de luxe
+ \, de A à Z 🛍️\n\nPour Loro Piana\, maison du groupe LVMH\, EMBI a 
+ pris en charge la création complète de la boutique.\n\nDans le luxe\, c
+ haque centimètre se voit. Nos équipes travaillent au rythme des marques
+  et de leurs ouvertures.\n\n✉️ Un projet de boutique ? Lien en bio.\n
+ \n#EMBI #EMBIParis #loropiana #boutique #retaildesign #amenagementboutiqu
+ e #luxe #architectureinterieure #agencement #paris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-16@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261216T173000Z
+DTEND:20261216T174500Z
+SUMMARY:Instagram EMBI : Toitures et zinguerie
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance aérienne).\nDossier 
+ : instagram/07-mer-16-dec-toitures-zinguerie\n\nSur les toits de Paris 
+ 🏙️\n\nCouvertures en zinc et en tuiles\, lucarnes\, verrières\, fen
+ êtres de toit et toute la zinguerie : gouttières\, descentes\, épis de
+  faîtage.\n\nUn toit bien refait\, c'est un immeuble protégé pour des 
+ décennies. Nos couvreurs-zingueurs interviennent sur les immeubles paris
+ iens comme sur les maisons.\n\n✉️ Une toiture à refaire ? Lien en bi
+ o.\n\n#EMBI #EMBIParis #toitsdeparis #zinguerie #couverture #couvreur #zi
+ nc #tuiles #lucarne #toiture #savoirfaire #artisans #paris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-18@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261218T173000Z
+DTEND:20261218T174500Z
+SUMMARY:Instagram EMBI : Appartement haussmannien · Neuilly-sur-Seine
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance classique\, élégant
+ e).\nDossier : instagram/08-ven-18-dec-appartement-neuilly\n\nLe caractè
+ re haussmannien\, intact 🤍\n\nÀ Neuilly-sur-Seine\, on a rénové cet
+  appartement en gardant tout ce qui fait son charme : parquet remis à ne
+ uf\, moulures\, lambris et cheminées. Et on a ajouté le sur-mesure : bi
+ bliothèques et placards\, cuisine en zellige noir\, salle d'eau en carre
+ aux sombres.\n\n📍 Neuilly-sur-Seine\n✉️ Votre appartement ? Lien e
+ n bio.\n\n#EMBI #EMBIParis #renovation #haussmannien #neuillysurseine #mo
+ ulures #lambris #bibliothequesurmesure #zellige #parquet #architectureint
+ erieure
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-21@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261221T113000Z
+DTEND:20261221T114500Z
+SUMMARY:Instagram EMBI : Atelier de haute joaillerie · Ploërmel
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance précise\, minimalist
+ e).\nDossier : instagram/09-lun-21-dec-atelier-joaillerie\n\nUn atelier d
+ e haute joaillerie\, de bout en bout 💎\n\nÀ Ploërmel\, EMBI a aména
+ gé tout l'atelier : postes d'établi des bijoutiers\, bureaux et circula
+ tions en cloisons vitrées\, patio et escaliers métalliques\, sanitaires
+  et toit-terrasse.\n\nDes métiers d'une grande précision méritent un l
+ ieu de travail à la hauteur.\n\n📍 Ploërmel\, Morbihan\n✉️ Un pro
+ jet professionnel ? Lien en bio.\n\n#EMBI #hautejoaillerie #atelier #amen
+ agement #bureaux #cloisonsvitrees #escaliermetallique #rooftop #bretagne 
+ #morbihan #architectureinterieure #projetsspecifiques
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-23@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261223T173000Z
+DTEND:20261223T174500Z
+SUMMARY:Instagram EMBI : Hôtel Bienvenue
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance joyeuse\, fêtes).\nD
+ ossier : instagram/10-mer-23-dec-hotel-bienvenue\n\nBienvenue 🎄\n\nÀ 
+ l'Hôtel Bienvenue\, EMBI a mené les travaux d'embellissement et de rén
+ ovation de l'ensemble du bâtiment.\n\nToute l'équipe EMBI vous souhaite
+  de belles fêtes de fin d'année ✨\n\n✉️ Un hôtel à rénover ? L
+ ien en bio.\n\n#EMBI #EMBIParis #hotelbienvenue #hotelparis #renovationho
+ tel #hotellerie #designhotel #salledebain #architectureinterieure #joyeus
+ esfetes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-28@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261228T113000Z
+DTEND:20261228T114500Z
+SUMMARY:Instagram EMBI : Appartement rue Saint-Dominique · Paris 7e
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance calme\, contemporaine
+ ).\nDossier : instagram/11-lun-28-dec-rue-saint-dominique\n\nVert sauge e
+ t sur-mesure 🌿\n\nRue Saint-Dominique\, on a entièrement rénové cet
+  appartement : entrée et rangements en menuiserie sur mesure vert sauge\
+ , cuisine blanche ouverte par une verrière\, salle d'eau en petits carre
+ aux verts et chambres avec tête de lit en bois.\n\n📍 Paris 7e\n✉️
+  On prépare vos projets 2027 ? Lien en bio.\n\n#EMBI #EMBIParis #renovat
+ ion #appartementparisien #paris7 #vertsauge #menuiseriesurmesure #sallede
+ au #carreauxverts #cuisineblanche #architectureinterieure
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embi-insta-2026-12-30@embi
+DTSTAMP:20261204T120000Z
+DTSTART:20261230T173000Z
+DTEND:20261230T174500Z
+SUMMARY:Instagram EMBI : Ravalement rue Nollet · Paris 17e
+DESCRIPTION:Reel + musique Sofiane Pamart (ambiance ample\, finale).\nDos
+ sier : instagram/12-mer-30-dec-ravalement-rue-nollet\n\nUne façade qui r
+ etrouve sa lumière 🏛️\n\nRue Nollet\, à Paris 17e\, EMBI a mené l
+ e ravalement de la façade en pierre d'un immeuble d'angle haussmannien\,
+  de l'échafaudage jusqu'aux balcons et aux modénatures.\n\nMerci à tou
+ s nos clients pour cette année. Rendez-vous en 2027 pour de nouveaux cha
+ ntiers 🥂\n\n📍 Paris 17e\n✉️ Un ravalement à prévoir ? Lien en
+  bio.\n\n#EMBI #EMBIParis #ravalement #facade #pierredetaille #haussmanni
+ en #paris17 #echafaudage #copropriete #savoirfaire #artisans #paris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Publier sur Instagram
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

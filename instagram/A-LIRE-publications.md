@@ -1,67 +1,34 @@
-# Publications Instagram EMBI : aujourd'hui et demain
+# Instagram EMBI : décembre 2026
 
-Tout est prêt à importer dans **Meta Business Suite** (business.facebook.com → *Planificateur* ou *Créer un reel*).
-Les vidéos sont **sans son** : la musique de Sofiane Pamart s'ajoute au moment de publier (voir plus bas).
+12 publications, du vendredi 4 au mercredi 30 décembre (lundi, mercredi, vendredi).
+Calendrier en images, avec un bouton pour copier chaque légende : https://claude.ai/artifact/VRFDeoEqeb44YKsfvMSNzu
 
-| | Aujourd'hui (4 déc.) | Demain (5 déc.) |
+Chaque dossier `NN-jour-date-chantier/` contient :
+- `reel-….mp4` : Reel vertical 1080×1920, 16 s, **sans son** (musique à ajouter dans l'appli) ;
+- `couverture-reel.jpg` : couverture du Reel ;
+- `carrousel/` : la même série en images 1080×1350, à publier en carrousel si vous préférez ;
+- `legende.txt` : légende et hashtags, prêts à coller.
+
+`calendrier.json` regroupe dates, heures et légendes ; `calendrier-instagram-EMBI.ics` s'importe dans Google Agenda / Apple Calendrier / Outlook (rappel 30 min avant chaque publication).
+
+| Date | Heure | Chantier |
 |---|---|---|
-| Chantier | Maison en pierre · Bordeaux | Appartement haussmannien · Paris 17e |
-| Reel (1080×1920, 16 s) | `1-aujourdhui-maison-en-pierre/reel-maison-en-pierre.mp4` | `2-demain-appartement-haussmannien/reel-appartement-haussmannien.mp4` |
-| Couverture du reel | `couverture-reel.jpg` | `couverture-reel.jpg` |
-| Carrousel (1080×1350) | `carrousel/01 → 09.jpg` | `carrousel/01 → 07.jpg` |
-| Horaire conseillé | 18 h 30 | 12 h 30 |
-| Musique (Sofiane Pamart) | *Letter* | *Kyoto* (ou *Hommage*) |
+| ven. 4 déc. | 18 h 30 | Maison en pierre · Bordeaux |
+| sam. 5 déc. | 12 h 30 | Appartement haussmannien · Paris 17e |
+| lun. 7 déc. | 12 h 30 | Le Grand Pigalle (hôtel) |
+| mer. 9 déc. | 18 h 30 | Appartement lumineux · Paris 8e |
+| ven. 11 déc. | 18 h 30 | Maison à colombages · Honfleur |
+| lun. 14 déc. | 12 h 30 | Boutique Loro Piana |
+| mer. 16 déc. | 18 h 30 | Toitures et zinguerie · Paris |
+| ven. 18 déc. | 18 h 30 | Appartement · Neuilly-sur-Seine |
+| lun. 21 déc. | 12 h 30 | Atelier de haute joaillerie · Ploërmel |
+| mer. 23 déc. | 18 h 30 | Hôtel Bienvenue (vœux de fin d'année) |
+| lun. 28 déc. | 12 h 30 | Appartement rue Saint-Dominique · Paris 7e |
+| mer. 30 déc. | 18 h 30 | Ravalement rue Nollet · Paris 17e (merci et rendez-vous en 2027) |
 
-Reel **ou** carrousel : le Reel touche plus de monde et porte la musique. Le carrousel sert de solution de secours ou de deuxième publication plus tard.
+## Musique (Sofiane Pamart)
 
----
-
-## Légende : aujourd'hui · Maison en pierre, Bordeaux
-
-```
-Une maison en pierre, rénovée de fond en comble 🏡
-
-On a gardé ce qui fait son âme (moulures, rosaces, cheminée, escalier en bois) et on a tout repensé autour : parquet en bâtons rompus, bibliothèque bleue et verrière en chêne sur mesure, sols en carreaux de ciment, salles de bains en terracotta et chambres sous la charpente.
-
-Un seul interlocuteur, tous les corps de métier coordonnés, du premier relevé à la remise des clés.
-
-📍 Bordeaux
-✉️ Votre projet de rénovation ? Lien en bio.
-
-#EMBI #EMBIParis #renovation #renovationmaison #maisonenpierre #architectureinterieure #decointerieure #parquetbatonsrompus #bibliothequesurmesure #carreauxdeciment #terracotta #avantapres #bordeaux #artisans
-```
-
-## Légende : demain · Appartement haussmannien, Paris 17e
-
-```
-L'haussmannien, version 2026 ✨
-
-Rénovation complète de cet appartement du 17e, en gardant moulures et cheminées : parquet en point de Hongrie, cuisine ouverte avec îlot central, salles de bains en faïence à chevrons et rangements sur mesure dans les chambres et l'entrée.
-
-EMBI, entreprise générale de rénovation tous corps de métier, à Paris depuis 2007.
-
-📍 Paris 17e
-✉️ Un appartement à rénover ? Lien en bio.
-
-#EMBI #EMBIParis #renovation #haussmannien #appartementparisien #paris17 #pointdehongrie #parquet #cuisineouverte #ilotcentral #salledebain #architectureinterieure #renovationparis #decointerieure
-```
-
----
-
-## Dans Meta Business Suite (sur ordinateur)
-
-1. **Créer un reel** → importer le `.mp4` → *Suivant*.
-2. Coller la légende, choisir la couverture (*Miniature* → importer `couverture-reel.jpg`).
-3. Cocher **Instagram** (et Facebook si vous voulez).
-4. **Programmer** : aujourd'hui 18 h 30 pour le premier, demain 12 h 30 pour le second.
-
-Pour un carrousel : *Créer une publication* → importer toutes les images du dossier `carrousel` dans l'ordre → légende → *Programmer*.
-
-## La musique de Sofiane Pamart
-
-Meta Business Suite sur ordinateur ne propose généralement **pas** la bibliothèque musicale d'Instagram, donc pas ses morceaux. Deux solutions :
-
-- **Le plus simple : l'appli Instagram sur téléphone.** *+* → *Reel* → choisir la vidéo → **🎵 Audio** → chercher « Sofiane Pamart » → choisir le passage → *Suivant* → légende → **Options avancées → Programmer cette publication** (ou *Partager* tout de suite).
-- **Appli Meta Business Suite sur téléphone** : selon le compte, le bouton *Ajouter de la musique* y propose la bibliothèque Instagram. Sinon, passer par l'appli Instagram.
-
-Selon les droits, certains morceaux peuvent être indisponibles pour les comptes professionnels. Dans ce cas, prenez un autre titre de Sofiane Pamart proposé dans la liste.
+Meta Business Suite sur ordinateur ne propose généralement pas la bibliothèque musicale d'Instagram.
+Pour avoir le piano de Sofiane Pamart : appli Instagram → + → Reel → la vidéo → **Audio** → « Sofiane Pamart »
+→ légende → **Options avancées → Programmer cette publication**.
+Sans musique : Meta Business Suite → Planificateur → Créer un reel / Créer une publication → Programmer.
